@@ -6,3 +6,7 @@
 	path = Recursos/Dividir-y-Conquistar--Programacion-dinamica-TPRO
 	url = https://github.com/JuanGuayazanC/Dividir-y-Conquistar--Programacion-dinamica-TPRO.git
 	branch = main
+[submodule "Recursos/Exposiciones-Programacion-Dinamica-TPRO"]
+	path = Recursos/Exposiciones-Programacion-Dinamica-TPRO
+	url = https://github.com/JuanGuayazanC/Exposiciones-Programacion-Dinamica-TPRO.git
+	branch = main
