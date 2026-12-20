@@ -20,7 +20,8 @@ Ingeniería de Sistemas · Escuela Colombiana de Ingeniería Julio Garavito
  ┣ 📂 Proyectos/
  ┃ ┗ 🔗 Minimizacion-costos-replicacion-TPRO                # Replicación óptima de archivos en servidores
  ┣ 📂 Recursos/
- ┃ ┗ 🔗 Dividir-y-Conquistar--Programacion-dinamica-TPRO    # Recurso: Dividir y conquistar y programación dinámica
+ ┃ ┣ 🔗 Dividir-y-Conquistar--Programacion-dinamica-TPRO    # Recurso: Dividir y conquistar y programación dinámica
+ ┃ ┗ 🔗 Exposiciones-Programacion-Dinamica-TPRO             # Recurso: Exposiciones de programación dinámica
  ┣ ⚙️ .gitmodules                                          # Rutas y URL de los submódulos
  ┗ 📄 README.md                                            # Este archivo
 ```
@@ -38,7 +39,7 @@ El curso recorre el diseño y el análisis formal de algoritmos, desde la especi
 ## Cosas a tener en cuenta
 
 - El proyecto es el ejercicio 12 de programación dinámica, que cada estudiante expuso en clase. El código entregado tenía un error en la recurrencia, corregido después en un commit aparte; el README del proyecto lo explica.
-- El recurso reúne ejercicios hechos en clase y compartidos por el profesor y los estudiantes; no es una entrega individual.
+- Los recursos no son entregas propias: uno reúne ejercicios hechos en clase por el profesor y los estudiantes, y el otro, las presentaciones con las que los compañeros expusieron sus ejercicios de programación dinámica.
 
 ## Herramientas
 
