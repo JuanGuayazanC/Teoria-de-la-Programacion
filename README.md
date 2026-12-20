@@ -39,7 +39,7 @@ El curso recorre el diseño y el análisis formal de algoritmos, desde la especi
 ## Cosas a tener en cuenta
 
 - El proyecto es el ejercicio 12 de programación dinámica, que cada estudiante expuso en clase. El código entregado tenía un error en la recurrencia, corregido después en un commit aparte; el README del proyecto lo explica.
-- Los recursos no son entregas propias: uno reúne ejercicios hechos en clase por el profesor y los estudiantes, y el otro, las presentaciones con las que los compañeros expusieron sus ejercicios de programación dinámica.
+- Los recursos no son entregas propias: uno reúne ejercicios hechos en clase por el profesor y los estudiantes, y el otro, las presentaciones con las que los compañeros expusieron sus ejercicios de programación dinámica, con el código que mostraban.
 
 ## Herramientas
 
